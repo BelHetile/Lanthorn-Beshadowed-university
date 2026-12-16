@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Abomination
+  m_Controller: {fileID: 9100000, guid: cde3a35d05f80b64ea6e2a5ba56954b9, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: aa59d846bf9635a41ac350a8b9ba5a5d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7e403b5ab3bfecb4d81abababb49a462, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c167b1b908eb8d6428707dc761bb3841, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d242c2a27bd468a46849a2b1ce1dce23, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: b5120605833f18540bcc9615795614a4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2d31b253c9d8eeb45b25826cebbb1ade, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 44201ef09026c194d94c59d112c98128, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ea4de7578e2c0b042ba4fd652f3926e0, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 9d71d6196f5f88e4ea0e01f8e6aa0705, type: 2}
+    m_OverrideClip: {fileID: 0}
+  - m_OriginalClip: {fileID: 7400000, guid: 904dc10e31bec69488652a5608311822, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 49e28ec11c6de0247b0272701c360fae, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 570af43823419b44c824478f634ae60d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1888b46ae647aa54685a44867ccc9682, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5cb4e079753613947ac79ef0340d657e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 16822a792e81cc34bb60d9827d7a986c, type: 2}

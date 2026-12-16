@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Star Spawn
+  m_Controller: {fileID: 9100000, guid: cde3a35d05f80b64ea6e2a5ba56954b9, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: aa59d846bf9635a41ac350a8b9ba5a5d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7529aa95b8857ea4187a3a33198a29b0, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c167b1b908eb8d6428707dc761bb3841, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 99412b1d19a518945a6e9f1428ba4a78, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: b5120605833f18540bcc9615795614a4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 708a5ecf8c8e50941bdef57360b8fe4b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 44201ef09026c194d94c59d112c98128, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 921e16cdbf849464e852f41b7631e444, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 9d71d6196f5f88e4ea0e01f8e6aa0705, type: 2}
+    m_OverrideClip: {fileID: 0}
+  - m_OriginalClip: {fileID: 7400000, guid: 904dc10e31bec69488652a5608311822, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f9a5fb68204c87348a83890d6ef85bac, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 570af43823419b44c824478f634ae60d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4b39bc8cc3fe94e4a9e7ce6e31aa78c0, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5cb4e079753613947ac79ef0340d657e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7836ab8334a36154ba8eb446609f965e, type: 2}

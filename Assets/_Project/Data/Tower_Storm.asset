@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c7a1d37e4d048541b68c7626a1bda0f, type: 3}
+  m_Name: Tower_Storm
+  m_EditorClassIdentifier: Assembly-CSharp::ARTD.Game.TowerDefinition
+  displayName: "\u041C\u0430\u044F\u043A \u0431\u0443\u0440\u0438"
+  description: "\u041C\u043E\u043B\u043D\u0438\u044F \u043F\u0435\u0440\u0435\u0441\u043A\u0430\u043A\u0438\u0432\u0430\u0435\u0442
+    \u043C\u0435\u0436\u0434\u0443 \u0442\u0432\u0430\u0440\u044F\u043C\u0438 \u0440\u044F\u0434\u043E\u043C"
+  kind: 3
+  icon: {fileID: 21300000, guid: fecd05e3c1732b244922c9173e365a7a, type: 3}
+  prefab: {fileID: 5027922146516666198, guid: 95c3c4f84b7c4e343b9e5e7e71533f6d, type: 3}
+  projectilePrefab: {fileID: 0}
+  fireSound: {fileID: 8300000, guid: 070551c05f2fb974e9725632093e9a9b, type: 3}
+  cost: 90
+  upgradeCosts: 460000006e000000
+  range: 0.15
+  damage: 13
+  fireRate: 0.8
+  projectileSpeed: 0
+  splashRadius: 0
+  slowFactor: 0
+  slowDuration: 0
+  chainTargets: 3
+  chainRange: 0.08
+  poisonDps: 0
+  poisonDuration: 0
+  damagePerLevel: 0.5
+  rangePerLevel: 0.1
+  fireRatePerLevel: 0.15
+  awakenCostGrowth: 1.35
+  damagePerAwakening: 0.5

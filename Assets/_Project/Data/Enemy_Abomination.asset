@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2707b18815548db4994eb1cd7e8f120b, type: 3}
+  m_Name: Enemy_Abomination
+  m_EditorClassIdentifier: Assembly-CSharp::ARTD.Game.EnemyDefinition
+  displayName: "\u0428\u043E\u0433\u0433\u043E\u0442"
+  icon: {fileID: 21300000, guid: e2da958fd1fb89c448ef823247a4cf98, type: 3}
+  prefab: {fileID: 8521782361986177459, guid: 09bdd96d541a74c449804674229aadfe, type: 3}
+  health: 260
+  speed: 0.045
+  reward: 15
+  baseDamage: 3
+  description: "\u0422\u0435\u043A\u0443\u0447\u0430\u044F \u043C\u0430\u0441\u0441\u0430
+    \u0433\u043B\u0430\u0437 \u0438 \u043F\u0430\u0441\u0442\u0435\u0439. \u0422\u0435\u043A\u0435\u043B\u0438-\u043B\u0438!
+    \u041E\u0447\u0435\u043D\u044C \u0436\u0438\u0432\u0443\u0447\u0438\u0439."
+  armor: 0
+  healPercent: 0
+  healRadius: 0.09
+  healInterval: 3
+  threat: 4
+  isBoss: 0
